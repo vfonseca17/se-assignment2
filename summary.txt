@@ -1,0 +1,1 @@
+Agile velocity is how much story point a software team can complete in a sprint. A burndown chart tracks the teams progress.
